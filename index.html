@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al - Irfan | Personal Resume Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <div class="utility-bar">
+        <div class="access-controls">
+            <button type="button" onclick="toggleMode('high-contrast')">High Contrast</button>
+            <button type="button" onclick="toggleMode('large-text')">Large Text</button>
+            <button type="button" onclick="toggleMode('text-only')">Text Only</button>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search keyword...">
+            <button type="button" onclick="searchPage()">Search</button>
+        </div>
+        <div class="clock-box">
+            <span id="liveClock"></span>
+        </div>
+    </div>
+
+    <header id="home" class="hero">
+        <img src="images/profile.jpg" alt="Portrait of Al-Irfan" class="profile-pic">
+        <h1 class="fade-in">Al-Irfan bin Azuhuri Mustaqim</h1>
+        <p class="subtitle">
+            <strong>Information Management Student</strong> at
+            <abbr title="Universiti Teknologi MARA">UiTM</abbr> |
+            <em>Web Designer</em> &amp; <u>Content Creator</u>
+        </p>
+            
+        <button type="button" class="btn" onclick="showGreeting()">Say Hello</button>
+        <p id="greetingMsg" class="notice"></p>
+    </header>
+
+    <nav class="navbar" aria-label="Main Navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#biodata">Biodata</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#family">Family</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#sitemap">Site Map</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" class="container">
+        <section id="biodata" class="card">
+            <h2>Biodata &amp; About Me</h2>
+            <p>
+                Hello! I am a final-year student aiming for 1<sup>st</sup> Class Honours in
+                <abbr title="Diploma in Information Management">IMD</abbr>. My daily routine runs on
+                curiosity, clean code, and plenty of H<sub>2</sub>O.
+            </p>
+            <pre class="bio-box">
+Full Name   : Al-Irfan bin Azuhuri Mustaqim
+UiTM ID     : 2024123456
+Date of Birth: 15 May 2005
+Location    : Shah Alam, Selangor
+Email       : al.irfan@example.com
+Credentials : Diploma in Information Management (UiTM)
+            </pre>
+            <p>
+                Download my full printable resume:
+                <a href="resume.pdf" class="inline-link">resume.pdf (Local File)</a>
+            </p>
+        </section>
+
+        <section id="experience" class="card">
+            <h2>Work &amp; Project Experience</h2>
+            <h3>Career Timeline</h3>
+            <ol>
+                <li><strong>2026:</strong> Web Content Intern at Digital Media Studio, Selangor</li>
+                <li><strong>2025:</strong> Student Committee Secretary, UiTM Information Club</li>
+                <li><strong>2024:</strong> Freelance Poster &amp; Website Designer</li>
+            </ol>
+
+            <h3>Key Responsibilities</h3>
+            <ul>
+                <li>Designed static HTML and CSS landing pages for small businesses.</li>
+                <li>Organized digital records and multimedia archives systematically.</li>
+                <li>Maintained club event schedules and published weekly announcements.</li>
+            </ul>
+        </section>
+
+        <section id="education" class="card">
+            <h2>Education Background</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th rowspan="2">Level</th>
+                        <th rowspan="2">Institution</th>
+                        <th colspan="2">Academic Details</th>
+                    </tr>
+                    <tr>
+                        <th>Year</th>
+                        <th>Achievement</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Diploma</td>
+                        <td>Universiti Teknologi MARA (UiTM)</td>
+                        <td>2024 - 2026</td>
+                        <td>CGPA 3.82 (Dean's List)</td>
+                    </tr>
+                    <tr>
+                        <td>Secondary</td>
+                        <td>SMK Seksyen 9, Shah Alam</td>
+                        <td>2019 - 2023</td>
+                        <td>SPM: 7A 2B</td>
+                    </tr>
+                    <tr>
+                        <td>Primary</td>
+                        <td>SK Seksyen 9, Shah Alam</td>
+                        <td>2013 - 2018</td>
+                        <td>UPSR: 5A 1B</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">Data verified and collected on 10 November 2026</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="skills" class="card">
+            <h2>Core Skills</h2>
+            <ul class="custom-list">
+                <li>HTML5 Semantic Structure &amp; Accessibility</li>
+                <li>CSS3 Responsive Layout &amp; Animations</li>
+                <li>Records &amp; Information Management</li>
+                <li>Basic JavaScript Interactivity</li>
+                <li>Graphic Design &amp; Video Editing</li>
+            </ul>
+        </section>
+
+        <section id="family" class="card">
+            <h2>My Family</h2>
+            <div class="family-grid">
+                <img src="images/family.jpg" alt="Al-Irfan with family members" class="family-photo">
+                <div>
+                    <p>My family is my greatest support system throughout my studies at UiTM.</p>
+                    <ul>
+                        <li><strong>Father:</strong> Roslan bin Ahmad (Civil Engineer)</li>
+                        <li><strong>Mother:</strong> Aminah binti Ismail (Teacher)</li>
+                        <li><strong>Older Sister:</strong> Nurul Huda (Accountant)</li>
+                        <li><strong>Younger Brother:</strong> Amirul Hakimi (Student)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="card">
+            <h2>Gallery &amp; Multimedia</h2>
+
+            <h3>Photo Collection</h3>
+            <div class="gallery-grid">
+                <figure>
+                    <img src="images/photo1.jpg" alt="Campus library view">
+                    <figcaption>UiTM Library Study Session</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/photo2.jpg" alt="Coding on a laptop">
+                    <figcaption>Web Design Practice</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/photo3.jpg" alt="Club event group photo">
+                    <figcaption>Student Club Leadership Camp</figcaption>
+                </figure>
+            </div>
+
+            <h3>Clickable External Thumbnails</h3>
+            <div class="thumb-row">
+                <a href="https://uitm.edu.my" target="_blank" rel="noopener">
+                    <img src="images/uitm-thumb.jpg" alt="Visit UiTM Official Website" class="thumb">
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener">
+                    <img src="images/github-thumb.jpg" alt="Visit GitHub Profile" class="thumb">
+                </a>
+            </div>
+
+            <h3>Interactive Workspace Image Map</h3>
+            <p>Click the left side of the desk to view Skills, or the right side to view Education.</p>
+            <img src="images/workspace.jpg" alt="Study desk with laptop and books" usemap="#deskmap" class="map-img" width="600" height="300">
+            <map name="deskmap">
+                <area shape="rect" coords="0,0,300,300" href="#skills" alt="Go to Skills Section">
+                <area shape="rect" coords="301,0,600,300" href="#education" alt="Go to Education Section">
+            </map>
+
+            <h3>Audio &amp; Video Introduction</h3>
+            <div class="media-grid">
+                <div>
+                    <p><strong>Voice Introduction (Audio)</strong></p>
+                    <audio controls>
+                        <source src="media/intro.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+                <div>
+                    <p><strong>Project Showcase (Video)</strong></p>
+                    <video controls width="320">
+                        <source src="media/showcase.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section id="sitemap" class="card">
+            <h2>Site Map &amp; Useful Links</h2>
+            <div class="sitemap-grid">
+                <div>
+                    <h3>Website Sections</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#biodata">Biodata &amp; About Me</a></li>
+                        <li><a href="#experience">Work Experience</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#skills">Core Skills</a></li>
+                        <li><a href="#family">Family</a></li>
+                        <li><a href="#gallery">Gallery &amp; Multimedia</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>External &amp; Accessibility Resources</h3>
+                    <ul>
+                        <li><a href="https://uitm.edu.my" target="_blank" rel="noopener">Universiti Teknologi MARA (UiTM)</a></li>
+                        <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools Web Tutorials</a></li>
+                        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub Repository</a></li>
+                        <li><a href="https://www.nvaccess.org" target="_blank" rel="noopener">NVDA Free Screen Reader (Accessibility Support)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Statement of Ownership:</strong> Created and maintained by Al-Irfan (UiTM ID: 2024123456) for IMD 318 Individual Project.</p>
+        <p>Contact: <a href="mailto:al.irfan@example.com">al.irfan@example.com</a></p>
+        <p>
+            Created: 1 November 2026 |
+            Last Updated: 29 November 2026 |
+            Data Collected: 10 November 2026
+        </p>
+        <p>&copy; 2026 Al-Irfan. All Rights Reserved. | <a href="#top">Back to Top</a></p>
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            document.getElementById("liveClock").textContent = now.toLocaleString();
+        }
+        updateClock();
+        setInterval(updateClock, 1000);
+
+        function showGreeting() {
+            const msg = document.getElementById("greetingMsg");
+            msg.textContent = "Thank you for visiting my personal resume website!";
+        }
+
+        function toggleMode(mode) {
+            document.body.classList.toggle(mode);
+        }
+
+        function searchPage() {
+            const query = document.getElementById("searchInput").value.trim().toLowerCase();
+            if (!query) {
+                alert("Please enter a keyword to search.");
+                return;
+            }
+            const sections = document.querySelectorAll("main section");
+            let found = false;
+            sections.forEach(function (sec) {
+                if (sec.textContent.toLowerCase().includes(query) && !found) {
+                    sec.scrollIntoView({ behavior: "smooth" });
+                    found = true;
+                }
+            });
+            if (!found) {
+                alert("No matching section found for: " + query);
+            }
+        }
+    </script>
+</body>
+</html>
